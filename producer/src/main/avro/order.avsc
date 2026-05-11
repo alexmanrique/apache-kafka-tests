@@ -1,0 +1,13 @@
+{
+  "namespace": "com.example.kafkaproducer.avro",
+  "type": "record",
+  "name": "Order",
+  "fields": [
+    {"name": "orderId", "type": "string"},
+    {"name": "customerId", "type": "string"},
+    {"name": "product", "type": "string"},
+    {"name": "quantity", "type": "int"},
+    {"name": "price", "type": "double"},
+    {"name": "timestamp", "type": "long"}
+  ]
+}
